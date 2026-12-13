@@ -103,8 +103,14 @@ enum MeteorIcons: string
      */
     case AnglesUp = 'meteor-icons:angles-up';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:angular */
+    case Angular = 'meteor-icons:angular';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:anthropic */
     case Anthropic = 'meteor-icons:anthropic';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:antigravity */
+    case Antigravity = 'meteor-icons:antigravity';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:app-gallery */
     case AppGallery = 'meteor-icons:app-gallery';
@@ -172,6 +178,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:arrow-up */
     case ArrowUp = 'meteor-icons:arrow-up';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:arrow-up-down */
+    case ArrowUpDown = 'meteor-icons:arrow-up-down';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:arrow-up-left */
     case ArrowUpLeft = 'meteor-icons:arrow-up-left';
 
@@ -189,6 +198,9 @@ enum MeteorIcons: string
      * @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:arrows-rotate
      */
     case ArrowsRotate = 'meteor-icons:arrows-rotate';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:asana */
+    case Asana = 'meteor-icons:asana';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:astro */
     case Astro = 'meteor-icons:astro';
@@ -214,6 +226,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bag-shopping */
     case BagShopping = 'meteor-icons:bag-shopping';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:ban */
+    case Ban = 'meteor-icons:ban';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:barcode */
     case Barcode = 'meteor-icons:barcode';
 
@@ -226,8 +241,20 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bars-sort */
     case BarsSort = 'meteor-icons:bars-sort';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:battery */
+    case Battery = 'meteor-icons:battery';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:battery-charging */
+    case BatteryCharging = 'meteor-icons:battery-charging';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bell */
     case Bell = 'meteor-icons:bell';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bell-dot */
+    case BellDot = 'meteor-icons:bell-dot';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bell-off */
+    case BellOff = 'meteor-icons:bell-off';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bilibili */
     case Bilibili = 'meteor-icons:bilibili';
@@ -240,6 +267,12 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bluesky */
     case Bluesky = 'meteor-icons:bluesky';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bluetooth */
+    case Bluetooth = 'meteor-icons:bluetooth';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bold */
+    case Bold = 'meteor-icons:bold';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bolt */
     case Bolt = 'meteor-icons:bolt';
@@ -286,6 +319,12 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:brackets-round */
     case BracketsRound = 'meteor-icons:brackets-round';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:brain */
+    case Brain = 'meteor-icons:brain';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:briefcase */
+    case Briefcase = 'meteor-icons:briefcase';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:broom */
     case Broom = 'meteor-icons:broom';
 
@@ -294,6 +333,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bug */
     case Bug = 'meteor-icons:bug';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:building */
+    case Building = 'meteor-icons:building';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:bullhorn */
     case Bullhorn = 'meteor-icons:bullhorn';
@@ -315,6 +357,15 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chain */
     case Chain = 'meteor-icons:chain';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chart-bar */
+    case ChartBar = 'meteor-icons:chart-bar';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chart-line */
+    case ChartLine = 'meteor-icons:chart-line';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chart-pie */
+    case ChartPie = 'meteor-icons:chart-pie';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:check */
     case Check = 'meteor-icons:check';
@@ -355,6 +406,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chevrons-down */
     case ChevronsDown = 'meteor-icons:chevrons-down';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chevrons-down-up */
+    case ChevronsDownUp = 'meteor-icons:chevrons-down-up';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chevrons-left */
     case ChevronsLeft = 'meteor-icons:chevrons-left';
 
@@ -363,6 +417,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chevrons-up */
     case ChevronsUp = 'meteor-icons:chevrons-up';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chevrons-up-down */
+    case ChevronsUpDown = 'meteor-icons:chevrons-up-down';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:chrome */
     case Chrome = 'meteor-icons:chrome';
@@ -396,6 +453,21 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:claude-code */
     case ClaudeCode = 'meteor-icons:claude-code';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:clipboard */
+    case Clipboard = 'meteor-icons:clipboard';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:clipboard-check */
+    case ClipboardCheck = 'meteor-icons:clipboard-check';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:clipboard-minus */
+    case ClipboardMinus = 'meteor-icons:clipboard-minus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:clipboard-plus */
+    case ClipboardPlus = 'meteor-icons:clipboard-plus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:clipboard-xmark */
+    case ClipboardXmark = 'meteor-icons:clipboard-xmark';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:clock */
     case Clock = 'meteor-icons:clock';
@@ -436,6 +508,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:coffee */
     case Coffee = 'meteor-icons:coffee';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:cog */
+    case Cog = 'meteor-icons:cog';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:coinbase */
     case Coinbase = 'meteor-icons:coinbase';
 
@@ -460,8 +535,14 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:comment-dots */
     case CommentDots = 'meteor-icons:comment-dots';
 
-    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:compact-disc */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:compact-disc
+     */
     case CompactDisc = 'meteor-icons:compact-disc';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:compass */
+    case Compass = 'meteor-icons:compass';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:compress */
     case Compress = 'meteor-icons:compress';
@@ -484,11 +565,17 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:credit-card */
     case CreditCard = 'meteor-icons:credit-card';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:crop */
+    case Crop = 'meteor-icons:crop';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:cross */
     case Cross = 'meteor-icons:cross';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:cube */
     case Cube = 'meteor-icons:cube';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:database */
+    case Database = 'meteor-icons:database';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:desktop */
     case Desktop = 'meteor-icons:desktop';
@@ -553,6 +640,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:expand */
     case Expand = 'meteor-icons:expand';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:external-link */
+    case ExternalLink = 'meteor-icons:external-link';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:eye */
     case Eye = 'meteor-icons:eye';
 
@@ -580,7 +670,10 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:facebook */
     case Facebook = 'meteor-icons:facebook';
 
-    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:facebook-alt */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:facebook-alt
+     */
     case FacebookAlt = 'meteor-icons:facebook-alt';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:feather */
@@ -591,6 +684,12 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file */
     case File = 'meteor-icons:file';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file-code */
+    case FileCode = 'meteor-icons:file-code';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file-down */
+    case FileDown = 'meteor-icons:file-down';
 
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
@@ -607,8 +706,14 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file-search */
     case FileSearch = 'meteor-icons:file-search';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file-sparkle */
+    case FileSparkle = 'meteor-icons:file-sparkle';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file-text */
     case FileText = 'meteor-icons:file-text';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:file-up */
+    case FileUp = 'meteor-icons:file-up';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:film */
     case Film = 'meteor-icons:film';
@@ -625,6 +730,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:fish */
     case Fish = 'meteor-icons:fish';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:flag */
+    case Flag = 'meteor-icons:flag';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:flipboard */
     case Flipboard = 'meteor-icons:flipboard';
 
@@ -636,6 +744,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:folder-minus */
     case FolderMinus = 'meteor-icons:folder-minus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:folder-open */
+    case FolderOpen = 'meteor-icons:folder-open';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:folder-plus */
     case FolderPlus = 'meteor-icons:folder-plus';
@@ -661,7 +772,10 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:gear-alt */
     case GearAlt = 'meteor-icons:gear-alt';
 
-    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:get-pocket */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:get-pocket
+     */
     case GetPocket = 'meteor-icons:get-pocket';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:ghost */
@@ -708,6 +822,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:globe */
     case Globe = 'meteor-icons:globe';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:gmail */
+    case Gmail = 'meteor-icons:gmail';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:gohugo */
     case Gohugo = 'meteor-icons:gohugo';
@@ -778,6 +895,15 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:hamlet */
     case Hamlet = 'meteor-icons:hamlet';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:hard-drive */
+    case HardDrive = 'meteor-icons:hard-drive';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:hash */
+    case Hash = 'meteor-icons:hash';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:heading */
+    case Heading = 'meteor-icons:heading';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:headphones */
     case Headphones = 'meteor-icons:headphones';
 
@@ -790,14 +916,29 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:home */
     case Home = 'meteor-icons:home';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:hourglass */
+    case Hourglass = 'meteor-icons:hourglass';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:hugo */
     case Hugo = 'meteor-icons:hugo';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:image */
     case Image = 'meteor-icons:image';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:image-down */
+    case ImageDown = 'meteor-icons:image-down';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:image-sparkle */
+    case ImageSparkle = 'meteor-icons:image-sparkle';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:image-up */
+    case ImageUp = 'meteor-icons:image-up';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:images */
     case Images = 'meteor-icons:images';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:inbox */
+    case Inbox = 'meteor-icons:inbox';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:incognito */
     case Incognito = 'meteor-icons:incognito';
@@ -811,11 +952,20 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:instagram */
     case Instagram = 'meteor-icons:instagram';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:italic */
+    case Italic = 'meteor-icons:italic';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:jira */
+    case Jira = 'meteor-icons:jira';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:key */
     case Key = 'meteor-icons:key';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:key-skeleton */
     case KeySkeleton = 'meteor-icons:key-skeleton';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:keyboard */
+    case Keyboard = 'meteor-icons:keyboard';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:language */
     case Language = 'meteor-icons:language';
@@ -862,6 +1012,15 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:leaf */
     case Leaf = 'meteor-icons:leaf';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:lightbulb */
+    case Lightbulb = 'meteor-icons:lightbulb';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:lightbulb-off */
+    case LightbulbOff = 'meteor-icons:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:linear */
+    case Linear = 'meteor-icons:linear';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:link */
     case Link = 'meteor-icons:link';
 
@@ -871,8 +1030,17 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:list */
     case List = 'meteor-icons:list';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:list-checks */
+    case ListChecks = 'meteor-icons:list-checks';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:list-music */
     case ListMusic = 'meteor-icons:list-music';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:list-ordered */
+    case ListOrdered = 'meteor-icons:list-ordered';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:loader */
+    case Loader = 'meteor-icons:loader';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:location */
     case Location = 'meteor-icons:location';
@@ -886,6 +1054,12 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:lock */
     case Lock = 'meteor-icons:lock';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:log-in */
+    case LogIn = 'meteor-icons:log-in';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:log-out */
+    case LogOut = 'meteor-icons:log-out';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:map */
     case Map = 'meteor-icons:map';
 
@@ -895,6 +1069,9 @@ enum MeteorIcons: string
      */
     case MapPin = 'meteor-icons:map-pin';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:mcp */
+    case Mcp = 'meteor-icons:mcp';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:mega */
     case Mega = 'meteor-icons:mega';
 
@@ -903,6 +1080,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:message-dots */
     case MessageDots = 'meteor-icons:message-dots';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:message-sparkle */
+    case MessageSparkle = 'meteor-icons:message-sparkle';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:messages */
     case Messages = 'meteor-icons:messages';
@@ -916,8 +1096,14 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:microchip */
     case Microchip = 'meteor-icons:microchip';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:microchip-ai */
+    case MicrochipAi = 'meteor-icons:microchip-ai';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:microphone */
     case Microphone = 'meteor-icons:microphone';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:microphone-off */
+    case MicrophoneOff = 'meteor-icons:microphone-off';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:microsoft */
     case Microsoft = 'meteor-icons:microsoft';
@@ -930,6 +1116,12 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:moon */
     case Moon = 'meteor-icons:moon';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:mountain */
+    case Mountain = 'meteor-icons:mountain';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:mouse */
+    case Mouse = 'meteor-icons:mouse';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:move-down */
     case MoveDown = 'meteor-icons:move-down';
@@ -958,6 +1150,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:nextjs */
     case Nextjs = 'meteor-icons:nextjs';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:notion */
+    case Notion = 'meteor-icons:notion';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:npm */
     case Npm = 'meteor-icons:npm';
 
@@ -982,6 +1177,12 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:palette */
     case Palette = 'meteor-icons:palette';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:panel-left */
+    case PanelLeft = 'meteor-icons:panel-left';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:panel-right */
+    case PanelRight = 'meteor-icons:panel-right';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:paper-plane */
     case PaperPlane = 'meteor-icons:paper-plane';
 
@@ -1003,6 +1204,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:paypal */
     case Paypal = 'meteor-icons:paypal';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:pen-nib */
+    case PenNib = 'meteor-icons:pen-nib';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:pencil */
     case Pencil = 'meteor-icons:pencil';
 
@@ -1014,6 +1218,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:phone */
     case Phone = 'meteor-icons:phone';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:phone-off */
+    case PhoneOff = 'meteor-icons:phone-off';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:pin */
     case Pin = 'meteor-icons:pin';
@@ -1042,6 +1249,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:printer */
     case Printer = 'meteor-icons:printer';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:prompt */
+    case Prompt = 'meteor-icons:prompt';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:qrcode */
     case Qrcode = 'meteor-icons:qrcode';
 
@@ -1057,14 +1267,23 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:react */
     case React = 'meteor-icons:react';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:receipt */
+    case Receipt = 'meteor-icons:receipt';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:reddit */
     case Reddit = 'meteor-icons:reddit';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:redo */
+    case Redo = 'meteor-icons:redo';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:refresh */
     case Refresh = 'meteor-icons:refresh';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:regex */
     case Regex = 'meteor-icons:regex';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:repeat */
+    case Repeat = 'meteor-icons:repeat';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:rhombus */
     case Rhombus = 'meteor-icons:rhombus';
@@ -1090,14 +1309,41 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:rss */
     case Rss = 'meteor-icons:rss';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:rust */
+    case Rust = 'meteor-icons:rust';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:search */
     case Search = 'meteor-icons:search';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:search-sparkle */
+    case SearchSparkle = 'meteor-icons:search-sparkle';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:server */
+    case Server = 'meteor-icons:server';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:share */
     case Share = 'meteor-icons:share';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield */
     case Shield = 'meteor-icons:shield';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield-check */
+    case ShieldCheck = 'meteor-icons:shield-check';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield-exclamation */
+    case ShieldExclamation = 'meteor-icons:shield-exclamation';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield-minus */
+    case ShieldMinus = 'meteor-icons:shield-minus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield-off */
+    case ShieldOff = 'meteor-icons:shield-off';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield-plus */
+    case ShieldPlus = 'meteor-icons:shield-plus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shield-xmark */
+    case ShieldXmark = 'meteor-icons:shield-xmark';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:shopping-bag */
     case ShoppingBag = 'meteor-icons:shopping-bag';
@@ -1116,6 +1362,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:skull */
     case Skull = 'meteor-icons:skull';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:slack */
+    case Slack = 'meteor-icons:slack';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:sliders */
     case Sliders = 'meteor-icons:sliders';
@@ -1174,6 +1423,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:sticker */
     case Sticker = 'meteor-icons:sticker';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:strikethrough */
+    case Strikethrough = 'meteor-icons:strikethrough';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:sun */
     case Sun = 'meteor-icons:sun';
 
@@ -1213,8 +1465,14 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:tag */
     case Tag = 'meteor-icons:tag';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:target */
+    case Target = 'meteor-icons:target';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:telegram */
     case Telegram = 'meteor-icons:telegram';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:tent */
+    case Tent = 'meteor-icons:tent';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:terminal */
     case Terminal = 'meteor-icons:terminal';
@@ -1231,13 +1489,28 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:thumbs-up */
     case ThumbsUp = 'meteor-icons:thumbs-up';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:ticket */
+    case Ticket = 'meteor-icons:ticket';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:tiktok */
     case Tiktok = 'meteor-icons:tiktok';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:timer */
+    case Timer = 'meteor-icons:timer';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:toggle-left */
+    case ToggleLeft = 'meteor-icons:toggle-left';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:toggle-right */
+    case ToggleRight = 'meteor-icons:toggle-right';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:trash */
     case Trash = 'meteor-icons:trash';
 
-    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:trash-can */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:trash-can
+     */
     case TrashCan = 'meteor-icons:trash-can';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:tree */
@@ -1263,6 +1536,12 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:triangle-exclamation */
     case TriangleExclamation = 'meteor-icons:triangle-exclamation';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:trophy */
+    case Trophy = 'meteor-icons:trophy';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:truck */
+    case Truck = 'meteor-icons:truck';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:tumblr */
     case Tumblr = 'meteor-icons:tumblr';
@@ -1303,8 +1582,20 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:twitter */
     case Twitter = 'meteor-icons:twitter';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:umbrella */
+    case Umbrella = 'meteor-icons:umbrella';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:underline */
+    case Underline = 'meteor-icons:underline';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:undo */
+    case Undo = 'meteor-icons:undo';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:unlink */
     case Unlink = 'meteor-icons:unlink';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:unlock */
+    case Unlock = 'meteor-icons:unlock';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:upload */
     case Upload = 'meteor-icons:upload';
@@ -1317,6 +1608,30 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:user */
     case User = 'meteor-icons:user';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:user-check */
+    case UserCheck = 'meteor-icons:user-check';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:user-minus */
+    case UserMinus = 'meteor-icons:user-minus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:user-plus */
+    case UserPlus = 'meteor-icons:user-plus';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:user-xmark */
+    case UserXmark = 'meteor-icons:user-xmark';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:users */
+    case Users = 'meteor-icons:users';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:utensils */
+    case Utensils = 'meteor-icons:utensils';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:video */
+    case Video = 'meteor-icons:video';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:video-off */
+    case VideoOff = 'meteor-icons:video-off';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:vimeo */
     case Vimeo = 'meteor-icons:vimeo';
@@ -1345,6 +1660,9 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:vuejs */
     case Vuejs = 'meteor-icons:vuejs';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wallet */
+    case Wallet = 'meteor-icons:wallet';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wave */
     case Wave = 'meteor-icons:wave';
 
@@ -1369,6 +1687,12 @@ enum MeteorIcons: string
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:whatsapp */
     case Whatsapp = 'meteor-icons:whatsapp';
 
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wifi */
+    case Wifi = 'meteor-icons:wifi';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wifi-off */
+    case WifiOff = 'meteor-icons:wifi-off';
+
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wikipedia */
     case Wikipedia = 'meteor-icons:wikipedia';
 
@@ -1380,6 +1704,9 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wordpress */
     case Wordpress = 'meteor-icons:wordpress';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:wrench */
+    case Wrench = 'meteor-icons:wrench';
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:x */
     case X = 'meteor-icons:x';
@@ -1395,4 +1722,10 @@ enum MeteorIcons: string
 
     /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:youtube */
     case Youtube = 'meteor-icons:youtube';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:zoom-in */
+    case ZoomIn = 'meteor-icons:zoom-in';
+
+    /** @see https://icones.js.org/collection/meteor-icons?icon=meteor-icons:zoom-out */
+    case ZoomOut = 'meteor-icons:zoom-out';
 }

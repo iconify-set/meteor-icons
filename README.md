@@ -47,8 +47,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `meteor-icons` |
-| Icons | 409 |
-| Deprecated icons | 22 (hidden by Iconify, still rendered) |
+| Icons | 510 |
+| Deprecated icons | 26 (hidden by Iconify, still rendered) |
 | Author | [zkreations](https://github.com/zkreations/icons) |
 | License | [MIT](https://github.com/zkreations/icons/blob/main/LICENSE) (`MIT`) |
 | Category | UI 24px |
